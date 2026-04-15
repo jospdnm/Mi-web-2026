@@ -1,0 +1,100 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 0;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #1a2a6c;
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Contenedor con scroll para móviles */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Espacio entre filas */
+}
+
+thead th {
+    background-color: #1a2a6c;
+    color: white;
+    padding: 18px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+/* Redondear esquinas del thead */
+thead th:first-child { border-radius: 10px 0 0 10px; }
+thead th:last-child { border-radius: 0 10px 10px 0; }
+
+tbody tr {
+    background: #ffffff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+tbody tr:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    background-color: #fcfdff;
+}
+
+td {
+    padding: 15px 20px;
+    color: #444;
+    border: none;
+}
+
+/* Estilo para el Nombre */
+.nombre {
+    font-weight: 700;
+    color: #1a2a6c;
+    font-size: 1.05rem;
+}
+
+/* Estilo para el Partido y Región */
+.partido-box {
+    background: #fff0f0;
+    color: #d63031;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    display: inline-block;
+}
+
+.region-tag {
+    display: block;
+    font-size: 0.75rem;
+    color: #636e72;
+    margin-top: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Estilo para la Dedicación */
+.dedicacion {
+    font-style: italic;
+    color: #2d3436;
+    border-left: 3px solid #1a2a6c;
+    padding-left: 10px;
+}

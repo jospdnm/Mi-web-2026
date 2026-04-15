@@ -1,0 +1,90 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f9;
+    color: #2d3436;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+h1 {
+    color: #1e272e;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+/* Contenedor de la tabla para scroll en móviles */
+.table-container {
+    width: 100%;
+    max-width: 1000px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+}
+
+/* Encabezado elegante */
+thead {
+    background: linear-gradient(135deg, #1e3799 0%, #0c2461 100%);
+    color: #ffffff;
+}
+
+th {
+    padding: 20px;
+    text-align: left;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Celdas del cuerpo */
+td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #edf2f7;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+/* Filas cebra */
+tbody tr:nth-child(even) {
+    background-color: #f9fbff;
+}
+
+/* Efecto al pasar el mouse */
+tbody tr:hover {
+    background-color: #f1f3ff;
+    transform: scale(1.002);
+}
+
+/* Estilo para la clase "partido" */
+.partido {
+    font-weight: 600;
+    color: #c0392b; /* Rojo para destacar el partido */
+    background: #fff5f5;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    display: inline-block;
+}
+
+/* Diseño responsivo para celulares */
+@media (max-width: 768px) {
+    h1 { font-size: 1.8rem; }
+    th, td { padding: 12px; font-size: 0.85rem; }
+}
+     

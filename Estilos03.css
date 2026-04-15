@@ -1,0 +1,115 @@
+/* Configuracion General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #1a3a5f;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 4px solid #d4af37; /* Dorado institucional */
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* Estilo para la lista de arriba */
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    max-width: 800px;
+}
+
+ul li {
+    background-color: #ffffff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-size: 0.9rem;
+    color: #1a3a5f;
+    border: 1px solid #ddd;
+    transition: transform 0.3s ease;
+}
+
+ul li:hover {
+    transform: translateY(-5px);
+    background-color: #1a3a5f;
+    color: white;
+}
+
+/* Estilo para la Tabla */
+table {
+    width: 100%;
+    max-width: 1000px;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden; /* Para que las esquinas redondeadas funcionen */
+    border: none; /* Quitamos el border="1" de HTML */
+}
+
+th {
+    background-color: #1a3a5f;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Filas cebra */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Efecto hover en filas */
+tbody tr:hover {
+    background-color: #f1f5f9;
+    transition: 0.3s;
+}
+
+/* Estilo de los enlaces (Botones de Foto) */
+a {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #d4af37;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+a:hover {
+    background-color: #b8962d;
+}
+
+/* Columna de Dedicacion (cursiva suave) */
+td:last-child {
+    font-style: italic;
+    color: #555;
+}

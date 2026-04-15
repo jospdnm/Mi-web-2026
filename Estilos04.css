@@ -1,0 +1,110 @@
+/* Configuración de Estilo para Parlamento Andino */
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: #eef2f3;
+    color: #2c3e50;
+    margin: 0;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #10ac84; /* Verde esmeralda */
+    text-align: center;
+    font-size: 2.5rem;
+    border-left: 10px solid #2e86de; /* Detalle azul */
+    padding-left: 20px;
+    margin-bottom: 40px;
+}
+
+/* Lista de Nombres Estilo Chips */
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 50px;
+}
+
+ul li {
+    background: #fff;
+    border: 2px solid #10ac84;
+    color: #10ac84;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+ul li:hover {
+    background: #10ac84;
+    color: white;
+    cursor: default;
+}
+
+/* Tabla Estilo Integración */
+table {
+    width: 100%;
+    max-width: 1100px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border: none;
+}
+
+th {
+    background: linear-gradient(to right, #10ac84, #2e86de);
+    color: white;
+    padding: 20px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+}
+
+td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #f1f1f1;
+    font-size: 1rem;
+}
+
+/* Estilo para los Partidos */
+td:nth-child(2) {
+    font-weight: bold;
+    color: #2e86de;
+}
+
+/* Botón de Foto */
+a {
+    background-color: #2e86de;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+a:hover {
+    background-color: #10ac84;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Hover en Filas */
+tbody tr:hover {
+    background-color: #f7fbff;
+}
+
+/* Columna de Dedicación */
+td:last-child {
+    border-left: 2px solid #eee;
+    color: #576574;
+}
